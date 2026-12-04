@@ -1,6 +1,4 @@
-select * from sales
-
---Biến động doanh số theo tháng
+--1. Biến động doanh số theo tháng
 select year, month, count(distinct store) as so_cua_hang, 
 	sum(sales) as tong_doanh_thu, round(avg(sales)) as dttb_ngay
 from sales
@@ -22,7 +20,7 @@ from nam n
 join thang12 t on n.year = t.year
 order by n.year
 
---Biến động theo thứ trong tuần
+--2. Biến động theo thứ trong tuần
 select DayOfWeek, count(distinct store) as so_cuahang, 
 	sum(sales) as tong_dt_ngay, round(avg(sales)) as dttb_ngay, 
 	round(avg(customers)) as khachtb_ngay, round(sum(sales)/sum(customers),2) as spend_per_cus
@@ -30,13 +28,13 @@ from sales
 group by dayofweek
 order by dayofweek
 
---Chi tiêu mỗi khách: Cửa hàng mạnh nhờ đông khách hay nhờ khách chi nhiều?
+--3. Chi tiêu mỗi khách
 select round(sum(sales)/sum(customers),2) as spend_per_cus,
 	round(avg(customers)) as khachtb_ngay,
 	round(avg(sales)) as dttb_ngay
 from sales
 
---Hiệu quả khuyến mãi
+--4. Hiệu quả khuyến mãi
 select dayofweek, promo,count(*)
 from sales
 group by dayofweek, promo
@@ -66,7 +64,7 @@ from p
 group by StoreType
 order by tang_doanh_thu_pct desc
 
---So sánh loại cửa hàng và mức hàng hóa
+--5. So sánh loại cửa hàng và mức hàng hóa
 select storetype, count(distinct store) as so_cua_hang,
 	round(avg(sales)) as dttb_ngay,
 	round(sum(sales)/sum(customers),2) as spend_per_cus,
@@ -91,14 +89,14 @@ from sales
 group by storetype, assortment
 order by storetype, assortment
 
---Ảnh hưởng của đối thủ
+--6. Ảnh hưởng của đối thủ
 select count(distinct store) as so_cua_hang,
 	round(avg(sales)) as dttb_ngay, round(avg(customers)) as khachtb_ngay,
 	round(sum(sales)/sum(customers),2) as spend_per_cus,
 	case 
 		when competitiondistance < 500 then '1. <500m'
-		when competitiondistance > 500 and competitiondistance < 2000 then '2. 500m - 2km'
-		when competitiondistance > 2000 and competitiondistance < 5000 then '3. 2km - 5km'
+		when competitiondistance < 2000 then '2. 500m - 2km'
+		when competitiondistance < 5000 then '3. 2km - 5km'
 		else '4. > 5km'
 	end as kc_doithu
 from sales
@@ -106,7 +104,7 @@ where competitiondistance is not null
 group by kc_doithu
 order by kc_doithu
 
---Xếp hạng cửa hàng
+--7. Xếp hạng cửa hàng
 with ct1 as (
 	select store, storetype, assortment,
 		round(avg(sales)) as dttb_ngay, round(avg(customers)) as khachtb_ngay, 
@@ -120,7 +118,7 @@ from ct1
 qualify ranking <= 10 or rank() over (order by dttb_ngay asc) <= 10
 order by ranking
 
---Phân nhóm cửa hàng thành 4 góc
+--8. Phân nhóm cửa hàng thành 4 góc
 with ct2 as (
 	select store, storetype, assortment, avg(sales) as dttb_ngay, avg(customers) as khachtb_ngay, sum(sales)/sum(customers) as spend_per_cus
 	from sales
@@ -156,7 +154,7 @@ from ct4
 group by nhom, assortment 
 order by nhom, assortment
 
---Kiểm tra tương quan
+--9. Kiểm tra tương quan
 with s as (
     select store, avg(customers) as khach, sum(sales)/sum(customers) as chi_tieu, avg(sales) as dt
     from sales

@@ -3,6 +3,7 @@
 Phân tích doanh số của **1.115 cửa hàng Rossmann (01/2013 - 07/2015)** để tìm ra yếu tố quyết định doanh thu và đề xuất hành động cho quản lý cửa hàng.
 
 📄 **Bài phân tích đầy đủ:** [Notion](https://speckle-option-f51.notion.site/Rossmann-Store-Sales-Ph-n-t-ch-hi-u-qu-c-a-h-ng-b-ng-SQL-Power-BI-42a2111afe5d80779b48e487d91fd27e)
+
 📊 **Dashboard (PDF):** [powerbi/rossmann_dashboard.pdf](powerbi/rossmann_dashboard.pdf)
 
 **Công cụ:** SQL (DuckDB, DBeaver) · Power BI · DAX

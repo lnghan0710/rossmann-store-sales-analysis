@@ -1,6 +1,6 @@
 # Rossmann Store Sales – Phân tích hiệu quả cửa hàng bằng SQL & Power BI
 
-Phân tích doanh số của **1.115 cửa hàng Rossmann (01/2013 – 07/2015)** để tìm ra yếu tố quyết định doanh thu và đề xuất hành động cho quản lý cửa hàng.
+Phân tích doanh số của **1.115 cửa hàng Rossmann (01/2013 - 07/2015)** để tìm ra yếu tố quyết định doanh thu và đề xuất hành động cho quản lý cửa hàng.
 
 📄 **Bài phân tích đầy đủ:** [Notion](https://speckle-option-f51.notion.site/Rossmann-Store-Sales-Ph-n-t-ch-hi-u-qu-c-a-h-ng-b-ng-SQL-Power-BI-42a2111afe5d80779b48e487d91fd27e)
 📊 **Dashboard (PDF):** [powerbi/rossmann_dashboard.pdf](powerbi/rossmann_dashboard.pdf)
@@ -12,10 +12,10 @@ Phân tích doanh số của **1.115 cửa hàng Rossmann (01/2013 – 07/2015)*
 ## Kết quả chính
 
 - **Lượt khách quyết định doanh thu:** tương quan 0,83, trong khi chi tiêu mỗi khách gần như không tương quan (0,00).
-- **Doanh thu có tính mùa vụ:** đỉnh vào tháng 12, cao hơn trung bình năm 22–26%.
+- **Doanh thu có tính mùa vụ:** đỉnh vào tháng 12, cao hơn trung bình năm 22-26%.
 - **Khuyến mãi tăng doanh thu 38,8%** nhờ cả lượt khách (+19,8%) lẫn chi tiêu mỗi khách (+15,9%).
 - **Cửa hàng loại b** (vốn đã đông khách) chỉ tăng 20% khi có khuyến mãi, bằng khoảng một nửa các loại khác.
-- **Mức hàng hóa đầy đủ** cho doanh thu cao hơn mức cơ bản 3–16% ở mọi loại cửa hàng.
+- **Mức hàng hóa đầy đủ** cho doanh thu cao hơn mức cơ bản 3-16% ở mọi loại cửa hàng.
 
 ## Đề xuất
 

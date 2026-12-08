@@ -1,3 +1,5 @@
+[English](README_EN.md) | **Tiếng Việt**
+
 # Rossmann Store Sales – Phân tích hiệu quả cửa hàng bằng SQL & Power BI
 
 Phân tích doanh số của **1.115 cửa hàng Rossmann (01/2013 - 07/2015)** để tìm ra yếu tố quyết định doanh thu và đề xuất hành động cho quản lý cửa hàng.
@@ -42,7 +44,8 @@ Phân tích doanh số của **1.115 cửa hàng Rossmann (01/2013 - 07/2015)** 
 
 ```
 rossmann-store-sales-analysis/
-├── README.md
+├── README.md                   # Bản tiếng Việt
+├── README_EN.md                # Bản tiếng Anh
 ├── sql/
 │   ├── 02_load_and_check.sql   # Nạp dữ liệu, kiểm tra chất lượng và làm sạch
 │   ├── 03_analysis.sql         # Các câu SQL trả lời câu hỏi kinh doanh

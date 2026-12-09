@@ -30,7 +30,7 @@ Phân tích doanh số của **1.115 cửa hàng Rossmann (01/2013 - 07/2015)** 
 ## Quy trình
 
 1. **Làm sạch dữ liệu (SQL):** 1.017.209 dòng → 844.338 dòng sau khi loại ngày đóng cửa và ngày mở cửa có doanh thu bằng 0. Phát hiện 180 cửa hàng thiếu dữ liệu nửa cuối 2014, nên dùng doanh thu trung bình mỗi cửa hàng mỗi ngày thay cho tổng doanh thu.
-2. **Phân tích (SQL):** 8 câu hỏi kinh doanh: mùa vụ, thứ trong tuần, khuyến mãi, loại cửa hàng, mức hàng hóa, đối thủ, xếp hạng và phân nhóm cửa hàng. Dùng CTE, window function (`RANK`, `NTILE`), `FILTER`, `MEDIAN`, `CORR`.
+2. **Phân tích (SQL):** 8 câu hỏi kinh doanh: mùa vụ, thứ trong tuần, khuyến mãi, loại cửa hàng, mức hàng hóa, đối thủ, xếp hạng và phân nhóm cửa hàng. Dùng CTE, window function (`RANK`), `FILTER`, `MEDIAN`, `CORR`.
 3. **Mô hình dữ liệu (Power BI):** star schema gồm `fact_sales`, `dim_store` và `DimDate`.
 4. **Dashboard (Power BI + DAX):** 3 trang: Tổng quan, Khuyến mãi, Hiệu quả cửa hàng. Các chỉ số được đối chiếu với kết quả SQL.
 

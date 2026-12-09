@@ -1,8 +1,8 @@
 **English** | [Tiếng Việt](README.md)
 
-# Rossmann Store Sales – Store Performance Analysis with SQL & Power BI
+# Rossmann Store Sales - Store Performance Analysis with SQL & Power BI
 
-An analysis of sales across **1,115 Rossmann stores (Jan 2013 – Jul 2015)** to identify the key drivers of revenue and recommend actions for store management.
+An analysis of sales across **1,115 Rossmann stores (Jan 2013 - Jul 2015)** to identify the key drivers of revenue and recommend actions for store management.
 
 📄 **Full write-up (Vietnamese):** [Notion](https://speckle-option-f51.notion.site/Rossmann-Store-Sales-Ph-n-t-ch-hi-u-qu-c-a-h-ng-b-ng-SQL-Power-BI-42a2111afe5d80779b48e487d91fd27e)
 

@@ -30,7 +30,7 @@ An analysis of sales across **1,115 Rossmann stores (Jan 2013 - Jul 2015)** to i
 ## Workflow
 
 1. **Data cleaning (SQL):** 1,017,209 rows → 844,338 rows after removing closed days and open days with zero sales. Found 180 stores missing data for the second half of 2014, so average sales per store per day is used instead of total sales.
-2. **Analysis (SQL):** 8 business questions: seasonality, day of week, promotions, store type, assortment level, competition, store ranking and store segmentation. Uses CTEs, window functions (`RANK`, `NTILE`), `FILTER`, `MEDIAN`, `CORR`.
+2. **Analysis (SQL):** 8 business questions: seasonality, day of week, promotions, store type, assortment level, competition, store ranking and store segmentation. Uses CTEs, window functions (`RANK`), `FILTER`, `MEDIAN`, `CORR`.
 3. **Data model (Power BI):** star schema with `fact_sales`, `dim_store` and `DimDate`.
 4. **Dashboard (Power BI + DAX):** 3 pages: Overview, Promotions, Store Performance. All metrics were cross-checked against the SQL results.
 

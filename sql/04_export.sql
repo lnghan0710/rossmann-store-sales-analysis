@@ -2,7 +2,7 @@
 copy (
     select store, date, dayOfWeek, sales, customers, promo, stateholiday, schoolholiday
     from sales
-) to 'D:/Portfolio DA Project/Rossmann/fact_sales.csv' (header);
+) to 'data/fact_sales.csv' (header);
 
 -- Bảng dimension: mỗi dòng = 1 cửa hàng
 copy (
@@ -15,4 +15,4 @@ copy (
     		else '4. > 5km'
     	end competitiongroup
     from store
-) to 'D:/Portfolio DA Project/Rossmann/dim_store.csv' (header);
+) to 'data/dim_store.csv' (header);

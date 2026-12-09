@@ -15,10 +15,10 @@ An analysis of sales across **1,115 Rossmann stores (Jan 2013 - Jul 2015)** to i
 ## Key Findings
 
 - **Customer traffic drives revenue:** correlation of 0.83, while spend per customer shows almost no correlation (0.00).
-- **Revenue is seasonal:** it peaks in December, 22–26% above the annual average.
+- **Revenue is seasonal:** it peaks in December, 22-26% above the annual average.
 - **Promotions lift revenue by 38.8%**, driven by both more customers (+19.8%) and higher spend per customer (+15.9%).
 - **Type b stores** (already high-traffic) gain only 20% from promotions, about half the uplift of other store types.
-- **The extended assortment level** delivers 3–16% more revenue than the basic level across every store type.
+- **The extended assortment level** delivers 3-16% more revenue than the basic level across every store type.
 
 ## Recommendations
 
